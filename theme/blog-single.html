@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+
+<!--
+ // WEBSITE: https://themefisher.com
+ // TWITTER: https://twitter.com/themefisher
+ // FACEBOOK: https://www.facebook.com/themefisher
+ // GITHUB: https://github.com/themefisher/
+-->
+
+<html >
+<head>
+
+  <!-- Basic Page Needs
+  ================================================== -->
+  <meta charset="utf-8">
+  <title data-translate="titles.NAME Article">NAME Article</title>
+
+  <!-- Mobile Specific Metas
+  ================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Health Care Medical Html5 Template">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="author" content="Themefisher">
+  <meta name="generator" content="Themefisher Novena HTML Template v1.0">
+  
+  <!-- theme meta -->
+  <meta name="theme-name" content="novena" />
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/blog-posts.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      // Initialize Firebase when DOM is ready
+      if (typeof initializeFirebaseConfig === 'function') {
+        initializeFirebaseConfig();
+      }
+    });
+  </script>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="/images/img.jpg" />
+
+  <!-- 
+  Essential stylesheets
+  =====================================-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/icofont/icofont.min.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick-theme.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "sJ33OGHQVNjGilKvj",
+      });
+   })();
+</script>
+
+<!-- Your form logic 
+<script src="js/script.js"></script>-->
+</head>
+
+<body id="top">
+
+<header>
+	<div class="header-top-bar">
+		<div class="container">
+			<div class="row align-items-center career-title">
+				<div class="col-lg-6">
+					<ul class="top-bar-info list-inline-item pl-0 mb-0">
+						<li class="list-inline-item">
+							<i class="icofont-location-pin mr-2"></i>
+							<span data-translate="full">ADDRESS</span>
+						</li>
+					</ul>
+				</div>
+				<div class="col-lg-6">
+					<div class="text-lg-right top-right-bar mt-2 mt-lg-0">
+						<a href="tel:+23-345-67890">
+							<span data-translate="contact">Appelez-nous: </span>
+							<span class="h4" >+216-xx-xxx-xxx</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+ <nav class="navbar navbar-expand-lg navbar-light bg-white navigation" id="navbar">
+    <div class="container">
+      <!-- Logo (optional) -->
+      <a class="navbar-brand" href="index.html">Logo</a>
+
+      <!-- 🔹 Toggler button (this was missing) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarmain" aria-controls="navbarmain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible menu -->
+      <div class="collapse navbar-collapse" id="navbarmain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item active"><a class="nav-link" href="index.html" data-translate="navigation.home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-translate="navigation.about">A propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html" data-translate="navigation.services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="navigation.contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="appoinment.html" data-translate="navigation.appointment">Rendez-vous</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog-sidebar.html" data-translate="navigation.blog">Articles</a></li>
+
+          <!-- Language Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle btn btn-outline-primary" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 <span data-translate="language_label">Language</span>
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="fr"><img src="images/team/fr.png" alt="France flag" width="25"> Français</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="ar"><img src="images/team/tn.png" alt="Tunisia flag" width="25"> العربية</a></li>
+            </ul>
+          </li>
+
+          <!-- Admin Mode Button -->
+          <li class="nav-item">
+            <button id="adminModeBtn" class="btn btn-outline-primary">
+              <i class="icofont-lock"></i>
+              <span data-translate="admin_mode"> Mode Admin</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <script src="js/navigation.js"></script>
+</header>
+
+
+
+<section class="section blog-wrap pt-0 career-title">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        
+<style>
+    .btn-link.text-danger {
+        opacity: 0.6;
+        transition: opacity 0.3s ease;
+    }
+    
+    .btn-link.text-danger:hover {
+        opacity: 1;
+    }
+    
+    .comment-area-box:hover .btn-link.text-danger {
+        opacity: 1;
+    }
+    .modal-content {
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.input-group .btn-outline-secondary {
+    border-color: #ced4da;
+}
+
+.input-group .btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+.custom-modal .modal-content {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f5ff 100%);
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(34, 58, 102, 0.15);
+}
+
+.custom-modal .modal-header {
+    background: linear-gradient(135deg, #223a66 0%, #375999 100%);
+    border: none;
+    border-radius: 25px 25px 0 0;
+    padding: 1.75rem;
+}
+
+.custom-modal .modal-title {
+    color: #ffffff;
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+}
+
+.custom-modal .modal-body {
+    padding: 2.5rem 2rem;
+}
+
+.custom-modal .form-label {
+    color: #223a66;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.custom-modal .form-control {
+    border-radius: 15px;
+    border: 2px solid #e1e8ff;
+    padding: 1rem 1.25rem;
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.custom-modal .form-control:focus {
+    border-color: #4d6eb7;
+    box-shadow: 0 0 0 4px rgba(77, 110, 183, 0.1);
+    background: #ffffff;
+}
+
+.custom-modal .btn-outline-light {
+    border-radius: 0 15px 15px 0;
+    border: 2px solid #e1e8ff;
+    color: #223a66;
+    transition: all 0.3s ease;
+}
+
+.custom-modal .btn-outline-light:hover {
+    background: #f0f5ff;
+    color: #223a66;
+}
+
+.custom-modal .modal-footer {
+    background: rgba(240, 245, 255, 0.5);
+    border-top: 1px solid rgba(77, 110, 183, 0.1);
+    border-radius: 0 0 25px 25px;
+    padding: 1.75rem;
+}
+
+.custom-modal .btn {
+    padding: 0.875rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.custom-modal .btn-secondary {
+    background: #8c98a8;
+    border: none;
+    color: #ffffff;
+}
+
+.custom-modal .btn-secondary:hover {
+    background: #7a8595;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(140, 152, 168, 0.3);
+}
+
+.custom-modal .btn-primary {
+    background: linear-gradient(135deg, #223a66 0%, #375999 100%);
+    border: none;
+    color: #ffffff;
+}
+
+.custom-modal .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(34, 58, 102, 0.3);
+}
+
+.custom-modal .text-danger {
+    color: #ff4d6b;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 77, 107, 0.1);
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+.custom-modal .icofont-lock,
+.custom-modal .icofont-key {
+    font-size: 1.25rem;
+    margin-right: 0.75rem;
+    color: #4d6eb7;
+}
+
+.custom-modal .btn-close {
+    color: #ffffff;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.custom-modal .btn-close:hover {
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+.input-group {
+    box-shadow: 0 5px 15px rgba(34, 58, 102, 0.05);
+    border-radius: 15px;
+}
+
+.custom-modal .modal-dialog {
+    max-width: 600px; /* Increased from default 500px */
+    width: 95%;
+    margin: 1.75rem auto;
+}
+
+.custom-modal .modal-content {
+    /* Update existing modal-content styles */
+    padding: 1.5rem;
+    min-height: 400px; /* Add minimum height */
+}
+
+.custom-modal .modal-body {
+    /* Update existing modal-body styles */
+    padding: 2.5rem 2.5rem; /* Increased padding */
+}
+
+.custom-modal .form-control {
+    /* Update existing form-control styles */
+    height: 3.5rem; /* Make input field taller */
+    font-size: 1.15rem; /* Slightly larger font */
+}
+</style>
+
+<div class="row career-title">
+	<div class="container py-5">
+  		<div id="articleDetails" class="blog-single"></div>
+		<div class="mt-5 d-flex justify-content-center align-items-center">
+				<ul class="list-inline mb-0" >
+					<li class="list-inline-item me-3" data-translate="title"> Partager : </li>
+					<li class="list-inline-item"><a href="#!" class="text-primary mx-2"><i class="icofont-facebook"></i></a></li>
+					<li class="list-inline-item"><a href="#!" class="text-primary mx-2"><i class="icofont-twitter"></i></a></li>
+					<li class="list-inline-item"><a href="#!" class="text-primary mx-2"><i class="icofont-pinterest"></i></a></li>
+					<li class="list-inline-item"><a href="#!" class="text-primary mx-2"><i class="icofont-linkedin"></i></a></li>
+				</ul>
+			</div>
+	</div>
+
+    <!-- Section des Commentaires -->
+    <div class="col-lg-12">
+        <div class="comment-area mt-4 mb-5">
+            <h4 class="mb-4" data-translate="titl">Commentaires</h4>
+            <div id="comments-container" class="comment-tree list-unstyled">
+                
+            </div>
+        </div>
+
+        <!-- Formulaire de Commentaire -->
+        <div class="col-lg-12">
+            <form class="comment-form my-5" id="comment-form">
+                <h4 class="mb-4" data-translate="write">Écrire un commentaire</h4>
+                <div id="form-alert" class="alert d-none"></div>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <input class="form-control" type="text" name="name" id="name" placeholder="Votre Nom" data-translate="name" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group mb-4">
+                    <textarea class="form-control" name="comment" id="comment" rows="5" 
+                        placeholder="Votre Commentaire" data-translate="comment" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-main btn-round-full" data-translate="submit">
+                    Publier le commentaire
+                </button>
+            </form>
+
+
+        </div>
+    </div>
+    <div class="modal fade custom-modal" id="deleteCommentModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-3">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="icofont-lock mr-2"></i> Authentification Administrateur
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="adminPassword" class="form-label">
+                        <i class="icofont-key mr-2"></i>Entrez le mot de passe administrateur
+                    </label>
+                    <div class="input-group">
+                        <input type="password" class="form-control" id="adminPassword" 
+                               placeholder="•••••••">
+                        <button class="btn btn-outline-light border-0 px-3" type="button" id="togglePassword"
+                                style="background: transparent; border-left: 1px solid #dee2e6 !important;">
+                            <i class="icofont-eye text-muted" id="eyeIcon"></i>
+                        </button>
+                    </div>
+                    <div class="text-danger mt-2 d-none" id="deleteError">
+                        <i class="icofont-warning-alt mr-1"></i> Mot de passe incorrect
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="icofont-close mr-1"></i> Annuler
+                </button>
+                <button type="button" class="btn btn-primary" id="confirmDelete">
+                    <i class="icofont-trash mr-1"></i> Supprimer
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<script>
+// Comment Form Handler
+document.getElementById('comment-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const formAlert = document.getElementById('form-alert');
+    const name = document.getElementById('name').value.trim();
+    const comment = document.getElementById('comment').value.trim();
+    
+    // Validation
+    if (!name || !comment) {
+        showAlert('Veuillez remplir tous les champs', 'danger');
+        return;
+    }
+    
+    try {
+        // Obtenir l'ID de l'article depuis l'URL
+        const params = new URLSearchParams(window.location.search);
+        const articleName = params.get('name');
+        
+        // Ajouter le commentaire à Firestore
+        await window.firebase.firestore().collection('comments').add({
+            articleName: articleName,
+            name: name,
+            comment: comment,
+            createdAt: window.firebase.firestore.FieldValue.serverTimestamp()
+        });
+        
+        // Afficher le message de succès et rafraîchir la page
+        showAlert('Commentaire publié avec succès !', 'success');
+        
+        // Attendre un court instant pour que l'utilisateur voie le message
+        setTimeout(() => {
+            window.location.reload();
+        }, 1000);
+        
+    } catch (error) {
+        console.error('Erreur lors de la publication du commentaire:', error);
+        showAlert('Erreur lors de la publication du commentaire. Veuillez réessayer.', 'danger');
+    }
+});
+
+// Alert Helper Function
+function showAlert(message, type) {
+    const alertDiv = document.getElementById('form-alert');
+    alertDiv.className = `alert alert-${type}`;
+    alertDiv.textContent = message;
+    alertDiv.classList.remove('d-none');
+    
+    // Hide alert after 3 seconds
+    setTimeout(() => {
+        alertDiv.classList.add('d-none');
+    }, 3000);
+}
+
+// Load and Display Comments
+async function loadComments() {
+    const params = new URLSearchParams(window.location.search);
+    const articleName = params.get('name');
+    
+    const commentsContainer = document.getElementById('comments-container');
+
+    try {
+        const snapshot = await window.firebase.firestore()
+            .collection('comments')
+			.where('articleName', '==', articleName)
+      		.orderBy('createdAt', 'desc')
+            .get(); // <-- one-time fetch
+
+        commentsContainer.innerHTML = ''; // Clear existing comments
+
+        if (snapshot.empty) {
+            console.log("Aucun commentaire trouvé pour l'article:", articleName);
+            commentsContainer.innerHTML = '<p class="text-muted" data-translate="no_comments">Aucun commentaire pour le moment. Soyez le premier à commenter !</p>';
+            return;
+        }
+
+        // Collecter les commentaires dans un tableau
+        const commentsArray = [];
+        snapshot.forEach(doc => {
+            commentsArray.push({
+                id: doc.id,
+                ...doc.data()
+            });
+        });
+
+        // Render comments from the array
+        commentsArray.forEach(comment => {
+            const date = comment.createdAt ? new Date(comment.createdAt.toDate()).toLocaleDateString('fr-FR', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            }) : 'Just now';
+
+        // In the loadComments function, update the commentHTML template:
+const commentHTML = `
+    <div class="comment-area-box d-block d-sm-flex mb-4 p-4 bg-white rounded shadow-sm">
+        <div class="comment-content w-100">
+            <div class="comment-info mb-2 d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1">${comment.name || "Anonymous"}</h5>
+                    <span class="text-muted small">
+                        <i class="icofont-calendar me-1"></i>${date}
+                    </span>
+                </div>
+                <div class="admin-controls">
+                    <button onclick="deleteComment('${comment.id}')" class="btn btn-link text-danger p-0" title="Delete Comment">
+                        <i class="icofont-trash"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="comment-text">
+                <p class="mb-0">${comment.comment || ""}</p>
+            </div>
+        </div>
+    </div>
+`;
+            
+            commentsContainer.innerHTML += commentHTML;
+        });
+
+    } catch (error) {
+        console.error("Error loading comments:", error.message);
+        commentsContainer.innerHTML = `<p class="text-danger">${error.message}</p>`;
+    }
+}
+// Add this function after the loadComments function:
+let commentToDelete = null;
+let deleteModal = null;
+
+async function deleteComment(commentId) {
+    commentToDelete = commentId;
+    
+    // Initialize modal if not already done
+    if (!deleteModal) {
+        deleteModal = new bootstrap.Modal(document.getElementById('deleteCommentModal'));
+        initializeDeleteModal();
+    }
+    
+    deleteModal.show();
+}
+
+function initializeDeleteModal() {
+    const modalElement = document.getElementById('deleteCommentModal');
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('adminPassword');
+    const confirmDelete = document.getElementById('confirmDelete');
+    
+    // Toggle password visibility
+    togglePassword.addEventListener('click', () => {
+        const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+        passwordInput.setAttribute('type', type);
+        
+        const icon = togglePassword.querySelector('i');
+        icon.classList.toggle('icofont-eye-alt');
+        icon.classList.toggle('icofont-eye-blocked');
+    });
+
+    // Handle delete confirmation
+    confirmDelete.addEventListener('click', async () => {
+        const password = passwordInput.value;
+        
+        try {
+            if (password === "f7e99f064a660c08") {
+                const db = window.firebase.firestore();
+                await db.collection('comments').doc(commentToDelete).delete();
+                deleteModal.hide();
+                showToast('Commentaire supprimé avec succès!', 'success');
+                setTimeout(() => {
+                    loadComments(); // Reload comments after deletion
+                }, 1000);
+            } else {
+                showToast('Mot de passe incorrect!', 'danger');
+            }
+        } catch (error) {
+            console.error("Error deleting comment:", error);
+            showToast('Erreur lors de la suppression: ' + error.message, 'danger');
+        }
+        
+        // Clear password
+        passwordInput.value = '';
+    });
+
+    // Clear password when modal is hidden
+    modalElement.addEventListener('hidden.bs.modal', () => {
+        passwordInput.value = '';
+        passwordInput.setAttribute('type', 'password');
+        const icon = togglePassword.querySelector('i');
+        icon.classList.add('icofont-eye-alt');
+        icon.classList.remove('icofont-eye-blocked');
+    });
+}
+
+// Initialize comments when the page loads
+document.addEventListener('DOMContentLoaded', loadComments);
+
+
+
+async function getArticleByName(name) {
+    try {
+		if (!window.firebase) {
+            console.error("Firebase is not initialized.");
+            return null;
+        }
+
+        console.log("Searching for article with name:", name);
+        const querySnapshot = await window.firebase.firestore()
+            .collection("articles")
+            .where("title", "==", name)
+            .get()
+		;
+		console.log("Query Snapshot Docs:", querySnapshot);
+
+        if (!querySnapshot.empty) {
+            const doc = querySnapshot.docs[0];
+            return { id: doc.id, ...doc.data() };
+        } else {
+            throw new Error("Article introuvable");
+        }
+    } catch (err) {
+        console.error("Erreur Firestore:", err.message);
+        return null;
+    }
+}
+
+function renderArticle(article) {
+  const container = document.getElementById("articleDetails");
+
+  const formattedDate = article.date
+    ? new Date(article.date).toLocaleDateString("fr-FR", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      })
+    : "Date non disponible";
+
+  const imageHTML = article.imageURL
+    ? `<img src="${article.imageURL}" alt="${article.title}" class="img-fluid w-100 mb-4">`
+    : "";
+
+  container.innerHTML = `
+    <div class="blog-single-post ">
+      <div class="feature-image mb-4">
+        	${imageHTML}
+      </div>
+      
+      <div class="blog-item-content mt-5">
+			<!-- Meta -->
+			<div class="blog-item-meta mb-3">
+				<span class="text-color-2 text-capitalize mr-3">
+				<i class="icofont-book-mark mr-2"></i>
+				${getCategoryDisplay(article.category)}
+				</span>
+				<span class="text-muted text-capitalize mr-3">
+					<i class="icofont-user mr-2"></i>
+					${article.author ? article.author : "Auteur inconnu"}
+				</span>
+				<span class="text-black text-capitalize mr-3">
+					<i class="icofont-calendar mr-2"></i>
+					${formattedDate}
+				</span>
+			</div>
+
+			<!-- Title -->
+			<h2 class="mb-4 text-md">
+				${article.title}
+			</h2>
+
+			<!-- Summary -->
+			${article.summary ? `
+			<p class="lead mb-4">${article.summary}</p>` : ''}
+
+			<!-- Example Quote Block -->
+			
+				
+			<p style="white-space: normal; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.8; font-size: 1.1rem; text-align: justify; padding: 1rem 1.5rem; background: #fff; border-left: 4px solid #007bff; box-shadow: 0 2px 6px rgba(0,0,0,0.08); border-radius: 6px; ">${article.content}</p>
+				
+			
+
+	
+
+			<!-- Footer tags + partage -->
+			
+		</div>
+	</div>
+  `;
+}
+
+window.addEventListener("DOMContentLoaded", async () => {
+    const params = new URLSearchParams(window.location.search);
+    const articleName = params.get("name");
+
+    if (!articleName) {
+        document.getElementById("articleDetails").innerHTML =
+            "<p class='text-danger'>Aucun article spécifié.</p>";
+        return;
+    }
+
+    const article = await getArticleByName(articleName);
+    if (article) {
+        renderArticle(article);
+    } else {
+        document.getElementById("articleDetails").innerHTML =
+            `<p class='text-danger'>Article introuvable.${articleName}</p>`
+    }
+});
+
+</script>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/blog-posts.js"></script>
+
+
+<!-- footer Start -->
+<footer class="footer section gray-bg career-title">
+	<div class="container">
+		<div class="row justify-content-center">
+
+
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="widget widget-contact mb-5 mb-lg-0">
+					<h4 class="text-capitalize mb-3" data-translate="footer.contact_us">Contactez-nous</h4>
+					<div class="divider mb-4"></div>
+
+					<div class="footer-contact-block mb-4">
+						<div class="icon d-flex align-items-center">
+							<i class="icofont-email mr-3"></i>
+							<span class="h6 mb-0" data-translate="footer.support_available">Support disponible  7j/7</span>
+						</div>
+						<h4 class="mt-2"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=NAME@email.com" target="_blank">NAME@email.com</a></h4>
+					</div>
+
+					<div class="footer-contact-block">
+						<div class="icon d-flex align-items-center">
+							<i class="icofont-support mr-3"></i>
+							<span class="h6 mb-0" data-translate="footer.working_hours">Lun. au Ven. : 8h00 - 17h00</span>
+						</div>
+						<h4 class="mt-2"><a href="tel:+23-345-67890">+23-456-6588</a></h4>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer-btm py-4 mt-5">
+			<div class="row align-items-center justify-content-between">
+				
+			</div>
+
+			<div class="row">
+				<div class="col-lg-4">
+					<a class="backtop scroll-top-to" href="#top">
+						<i class="icofont-long-arrow-up"></i>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+   
+
+    <!-- 
+    Essential Scripts
+    =====================================-->
+    <script src="plugins/jquery/jquery.js"></script>
+    <script src="plugins/bootstrap/bootstrap.min.js"></script>
+    <script src="plugins/slick-carousel/slick/slick.min.js"></script>
+    <script src="plugins/shuffle/shuffle.min.js"></script>
+
+    <!-- Configuration -->
+    <script src="js/config.js"></script>
+    
+    
+    <!-- Firebase ES6 Module -->
+    <script type="module">
+        import { firebaseManager } from './js/firebase-config.js';
+        
+        // Make it globally available for the website
+        window.firebaseManager = firebaseManager;
+        
+        // Dispatch ready event for other scripts
+        window.dispatchEvent(new CustomEvent('firebaseReady'));
+    </script>
+
+    <!-- Google Map -->
+    <script>
+        // Load Google Maps API with key from configuration
+        const mapScript = document.createElement('script');
+        mapScript.src = `https://maps.googleapis.com/maps/api/js?key=${window.GOOGLE_MAPS_API_KEY || ''}`;
+        document.head.appendChild(mapScript);
+    </script>
+    <script src="plugins/google-map/gmap.js"></script>
+    
+    <!-- Main Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/lang.js"></script>
+
+  </body>
+  </html>

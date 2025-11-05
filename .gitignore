@@ -1,0 +1,20 @@
+Thumbs.db
+.DS_Store
+.dist
+.tmp
+.sass-cache
+npm-debug.log
+node_modules
+package-lock.json
+yarn.lock
+netlify
+
+# Ignore environment files for security
+.env
+.env.local
+.env.development
+.env.production
+
+# Environment variables and API keys
+.env
+source/js/config.js

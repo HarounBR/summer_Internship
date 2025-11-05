@@ -1,0 +1,67 @@
+<header>
+	<div class="header-top-bar">
+		<div class="container">
+			<div class="row align-items-center career-title">
+				<div class="col-lg-6">
+					<ul class="top-bar-info list-inline-item pl-0 mb-0">
+						<li class="list-inline-item">
+							<i class="icofont-location-pin mr-2"></i>
+							<span data-translate="full">ADDRESS</span>
+						</li>
+					</ul>
+				</div>
+				<div class="col-lg-6">
+					<div class="text-lg-right top-right-bar mt-2 mt-lg-0">
+						<a href="tel:+23-345-67890">
+							<span data-translate="contact">Appelez-nous: </span>
+							<span class="h4" >+216-xx-xxx-xxx</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+ <nav class="navbar navbar-expand-lg navbar-light bg-white navigation" id="navbar">
+    <div class="container">
+      <!-- Logo (optional) -->
+      <a class="navbar-brand" href="index.html">Logo</a>
+
+      <!-- 🔹 Toggler button (this was missing) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarmain" aria-controls="navbarmain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible menu -->
+      <div class="collapse navbar-collapse" id="navbarmain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item active"><a class="nav-link" href="index.html" data-translate="navigation.home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-translate="navigation.about">A propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html" data-translate="navigation.services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="navigation.contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="appoinment.html" data-translate="navigation.appointment">Rendez-vous</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog-sidebar.html" data-translate="navigation.blog">Articles</a></li>
+
+          <!-- Language Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle btn btn-outline-primary" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 <span data-translate="language_label">Language</span>
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="fr"><img src="images/team/fr.png" alt="France flag" width="25"> Français</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="ar"><img src="images/team/tn.png" alt="Tunisia flag" width="25"> العربية</a></li>
+            </ul>
+          </li>
+
+          <!-- Admin Mode Button -->
+          <li class="nav-item">
+            <button id="adminModeBtn" class="btn btn-outline-primary">
+              <i class="icofont-lock"></i>
+              <span data-translate="admin_mode"> Mode Admin</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <script src="js/navigation.js"></script>
+</header>

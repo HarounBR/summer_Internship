@@ -1,0 +1,98 @@
+.admin-container {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem 0;
+        }
+        .admin-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .admin-header {
+            background: linear-gradient(135deg, #223ce9 0%, #4e73df 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        .upload-zone {
+            border: 2px dashed #dee2e6;
+            border-radius: 10px;
+            padding: 3rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .upload-zone:hover {
+            border-color: #4e73df;
+            background-color: #f8f9ff;
+        }
+        .upload-zone.dragover {
+            border-color: #223ce9;
+            background-color: #e3f2fd;
+        }
+        .mode-toggle {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 0.5rem;
+        }
+        .mode-btn {
+            border: none;
+            background: transparent;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .mode-btn.active {
+            background: #4e73df;
+            color: white;
+        }
+        .editor-section {
+            display: none;
+        }
+        .editor-section.active {
+            display: block;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #4e73df;
+            box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #223ce9 0%, #4e73df 100%);
+            border: none;
+        }
+        .file-info {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+        .image-upload-container {
+            border: 2px dashed #dee2e6;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        .image-preview-zone {
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .image-preview-zone:hover {
+            background-color: #f8f9ff;
+            border-color: #4e73df;
+        }
+        .image-preview-zone.dragover {
+            border-color: #223ce9;
+            background-color: #e3f2fd;
+        }
+        .image-placeholder {
+            color: #6c757d;
+        }
+        .image-controls {
+            padding: 0 1rem 1rem;
+        }

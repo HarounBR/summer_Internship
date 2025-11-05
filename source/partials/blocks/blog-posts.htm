@@ -1,0 +1,253 @@
+<style>
+	.admin-controls {
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.admin-controls:hover {
+    opacity: 1;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+.custom-modal .modal-content {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f5ff 100%);
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(34, 58, 102, 0.15);
+}
+
+.custom-modal .modal-header {
+    background: linear-gradient(135deg, #223a66 0%, #375999 100%);
+    border: none;
+    border-radius: 25px 25px 0 0;
+    padding: 1.75rem;
+}
+
+.custom-modal .modal-title {
+    color: #ffffff;
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+}
+
+.custom-modal .modal-body {
+    padding: 2.5rem 2rem;
+}
+
+.custom-modal .form-label {
+    color: #223a66;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.custom-modal .form-control {
+    border-radius: 15px;
+    border: 2px solid #e1e8ff;
+    padding: 1rem 1.25rem;
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.custom-modal .form-control:focus {
+    border-color: #4d6eb7;
+    box-shadow: 0 0 0 4px rgba(77, 110, 183, 0.1);
+    background: #ffffff;
+}
+
+.custom-modal .btn-outline-light {
+    border-radius: 0 15px 15px 0;
+    border: 2px solid #e1e8ff;
+    color: #223a66;
+    transition: all 0.3s ease;
+}
+
+.custom-modal .btn-outline-light:hover {
+    background: #f0f5ff;
+    color: #223a66;
+}
+
+.custom-modal .modal-footer {
+    background: rgba(240, 245, 255, 0.5);
+    border-top: 1px solid rgba(77, 110, 183, 0.1);
+    border-radius: 0 0 25px 25px;
+    padding: 1.75rem;
+}
+
+.custom-modal .btn {
+    padding: 0.875rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.custom-modal .btn-secondary {
+    background: #8c98a8;
+    border: none;
+    color: #ffffff;
+}
+
+.custom-modal .btn-secondary:hover {
+    background: #7a8595;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(140, 152, 168, 0.3);
+}
+
+.custom-modal .btn-primary {
+    background: linear-gradient(135deg, #223a66 0%, #375999 100%);
+    border: none;
+    color: #ffffff;
+}
+
+.custom-modal .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(34, 58, 102, 0.3);
+}
+
+.custom-modal .text-danger {
+    color: #ff4d6b;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 77, 107, 0.1);
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+.custom-modal .icofont-lock,
+.custom-modal .icofont-key {
+    font-size: 1.25rem;
+    margin-right: 0.75rem;
+    color: #4d6eb7;
+}
+
+.custom-modal .btn-close {
+    color: #ffffff;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.custom-modal .btn-close:hover {
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+.input-group {
+    box-shadow: 0 5px 15px rgba(34, 58, 102, 0.05);
+    border-radius: 15px;
+}
+
+.custom-modal .modal-dialog {
+    max-width: 600px; /* Increased from default 500px */
+    width: 95%;
+    margin: 1.75rem auto;
+}
+
+.custom-modal .modal-content {
+    /* Update existing modal-content styles */
+    padding: 1.5rem;
+    min-height: 400px; /* Add minimum height */
+}
+
+.custom-modal .modal-body {
+    /* Update existing modal-body styles */
+    padding: 2.5rem 2.5rem; /* Increased padding */
+}
+
+.custom-modal .form-control {
+    /* Update existing form-control styles */
+    height: 3.5rem; /* Make input field taller */
+    font-size: 1.15rem; /* Slightly larger font */
+}
+
+</style>
+<div class="col-lg-8">
+	<!-- Loading State -->
+	<div id="articlesLoading" class="text-center py-5">
+		<div class="spinner-border text-primary" role="status">
+			<span class="visually-hidden">Chargement...</span>
+		</div>
+		<p class="mt-3 text-muted">Chargement des articles...</p>
+	</div>
+
+	<!-- Error State -->
+	<div id="articlesError" class="alert alert-warning d-none" role="alert">
+		<h4 class="alert-heading">Erreur de chargement</h4>
+		<p>Impossible de charger les articles depuis Firebase.</p>
+		<button class="btn btn-outline-warning" onclick="loadArticles()">Réessayer</button>
+	</div>
+
+	<!-- No Articles State -->
+	<div id="noArticles" class="text-center py-5 d-none">
+		<i class="icofont-file-document display-1 text-muted mb-3"></i>
+		<h4>Aucun article disponible</h4>
+		<p class="text-muted">Les articles apparaîtront ici une fois publiés.</p>
+	</div>
+
+	<!-- Articles Container -->
+	<div id="articlesContainer" class="row d-none">
+		<!-- Articles will be dynamically inserted here -->
+	</div>
+
+<div class="modal fade custom-modal" id="deleteArticleModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-3">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="icofont-lock mr-2"></i> Authentification Administrateur
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <label for="adminPassword" class="form-label">
+                    <i class="icofont-key mr-2"></i>Entrez le mot de passe administrateur
+                </label>
+                <div class="input-group">
+                    <input type="password" class="form-control" id="adminPassword" 
+                           placeholder="•••••••">
+                    <button class="btn btn-outline-light border-0 px-3" type="button" id="togglePassword"
+                            style="background: transparent; border-left: 1px solid #dee2e6 !important;">
+                        <i class="icofont-eye text-muted" id="eyeIcon"></i>
+                    </button>
+                </div>
+                <div class="text-danger mt-2 d-none" id="deleteError">
+                    <i class="icofont-warning-alt mr-1"></i> Mot de passe incorrect.
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="icofont-close mr-1"></i> Annuler
+                </button>
+                <button type="button" class="btn btn-primary" id="confirmDelete">
+                    <i class="icofont-trash mr-1"></i> Supprimer
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+	<!-- Pagination -->
+	<div id="paginationContainer" class="col-lg-12 d-none">
+		<nav class="pagination py-2 d-inline-block">
+			<div class="nav-links" id="paginationLinks">
+				<!-- Pagination will be dynamically generated -->
+			</div>
+		</nav>
+	</div>
+</div>
+
+<script src="js/blog-posts.js"></script>
+

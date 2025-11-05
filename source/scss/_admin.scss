@@ -1,0 +1,6 @@
+.admin-controls {
+    display: none; /* Hidden by default */
+    &.show {
+        display: block; /* Show when admin mode is active */
+    }
+}

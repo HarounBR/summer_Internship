@@ -1,0 +1,74 @@
+/**
+ * WEBSITE: https://themefisher.com
+ * TWITTER: https://twitter.com/themefisher
+ * FACEBOOK: https://www.facebook.com/themefisher
+ * GITHUB: https://github.com/themefisher/
+ */
+
+.search-form {
+  position: relative;
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.search-btn:hover {
+  color: #223ce9;
+}
+
+.search-form input {
+  padding-right: 40px;
+}
+
+#searchInfo {
+  font-size: 0.85rem;
+}
+
+.search-highlight {
+  background-color: #fff3cd;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+/* Category filter styling */
+.category-filter {
+  color: #6c757d;
+  text-decoration: none;
+  padding: 0.25rem 0;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.category-filter:hover {
+  color: #223ce9;
+  text-decoration: none;
+}
+
+.category-filter.active {
+  color: #223ce9;
+  font-weight: 600;
+}
+
+.category-filter.active i {
+  color: #223ce9;
+}
+
+/* Search info styling */
+.search-info-container {
+  background-color: #f8f9fa;
+  border-left: 3px solid #223ce9;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  margin-top: 0.5rem;
+}
+/*# sourceMappingURL=article.css.map */

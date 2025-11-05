@@ -1,0 +1,326 @@
+<!--
+ // WEBSITE: https://themefisher.com
+ // TWITTER: https://twitter.com/themefisher
+ // FACEBOOK: https://www.facebook.com/themefisher
+ // GITHUB: https://github.com/themefisher/
+-->
+
+
+<!DOCTYPE html>
+<html >
+<head>
+
+  <!-- Basic Page Needs
+  ================================================== -->
+  <meta charset="utf-8">
+  <title data-translate="titles.Novena- Health Care &amp; Medical template">Novena- Health Care &amp; Medical template</title>
+
+  <!-- Mobile Specific Metas
+  ================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Health Care Medical Html5 Template">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="author" content="Themefisher">
+  <meta name="generator" content="Themefisher Novena HTML Template v1.0">
+  
+  <!-- theme meta -->
+  <meta name="theme-name" content="novena" />
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/blog-posts.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      // Initialize Firebase when DOM is ready
+      if (typeof initializeFirebaseConfig === 'function') {
+        initializeFirebaseConfig();
+      }
+    });
+  </script>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="/images/img.jpg" />
+
+  <!-- 
+  Essential stylesheets
+  =====================================-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/icofont/icofont.min.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick-theme.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "sJ33OGHQVNjGilKvj",
+      });
+   })();
+</script>
+
+<!-- Your form logic 
+<script src="js/script.js"></script>-->
+</head>
+
+<body id="top">
+
+<header>
+	<div class="header-top-bar">
+		<div class="container">
+			<div class="row align-items-center career-title">
+				<div class="col-lg-6">
+					<ul class="top-bar-info list-inline-item pl-0 mb-0">
+						<li class="list-inline-item">
+							<i class="icofont-location-pin mr-2"></i>
+							<span data-translate="full">ADDRESS</span>
+						</li>
+					</ul>
+				</div>
+				<div class="col-lg-6">
+					<div class="text-lg-right top-right-bar mt-2 mt-lg-0">
+						<a href="tel:+23-345-67890">
+							<span data-translate="contact">Appelez-nous: </span>
+							<span class="h4" >+216-xx-xxx-xxx</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+ <nav class="navbar navbar-expand-lg navbar-light bg-white navigation" id="navbar">
+    <div class="container">
+      <!-- Logo (optional) -->
+      <a class="navbar-brand" href="index.html">Logo</a>
+
+      <!-- 🔹 Toggler button (this was missing) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarmain" aria-controls="navbarmain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible menu -->
+      <div class="collapse navbar-collapse" id="navbarmain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item active"><a class="nav-link" href="index.html" data-translate="navigation.home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-translate="navigation.about">A propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html" data-translate="navigation.services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="navigation.contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="appoinment.html" data-translate="navigation.appointment">Rendez-vous</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog-sidebar.html" data-translate="navigation.blog">Articles</a></li>
+
+          <!-- Language Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle btn btn-outline-primary" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 <span data-translate="language_label">Language</span>
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="fr"><img src="images/team/fr.png" alt="France flag" width="25"> Français</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" data-lang="ar"><img src="images/team/tn.png" alt="Tunisia flag" width="25"> العربية</a></li>
+            </ul>
+          </li>
+
+          <!-- Admin Mode Button -->
+          <li class="nav-item">
+            <button id="adminModeBtn" class="btn btn-outline-primary">
+              <i class="icofont-lock"></i>
+              <span data-translate="admin_mode"> Mode Admin</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <script src="js/navigation.js"></script>
+</header>
+
+
+<!-- Slider Start -->
+ <style>
+	.rtl {
+  direction: rtl;
+  text-align: left 100%;
+}
+ </style>
+<section class="banner ">
+	<div class="container ">
+		<div class="row ">
+			<div class="col-lg-6 col-md-12 col-xl-7 career-title">
+				<div class="block ">
+					<div class="divider mb-3 "></div>
+					<span class="text-uppercase text-sm letter-spacing " data-translate="hero_title">Médecin spécialisée en santé infantile</span>
+					<h1 class="mb-3 mt-3 " data-translate="hero_description">Offrant des soins attentifs pour nourrissons, enfants et adolescents.</h1>
+					
+					
+					<p class="mb-4 pr-5 " data-translate="commitment_children_health">Nous nous engageons à assurer le bien-être et la santé de vos enfants, de la naissance jusqu'à l'adolescence.</p>
+					<div class="btn-container ">
+						<a href="about.html" target="_blank" class="btn btn-main-2 btn-icon btn-round-full " data-translate="slider-button">Voir A propos <i class="icofont-simple-right ml-2 translatable"></i></a>
+					</div>
+				</div>	
+			</div>
+		</div>
+	</div>
+</section>
+<section class="features">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12">
+				<div class="feature-block d-lg-flex career-title">
+					<div class="feature-item mb-5 mb-lg-0">
+						<div class="feature-icon mb-4">
+							<i class="icofont-surgeon-alt"></i>
+						</div>
+					<span data-translate="service_24">Service Rapide</span>
+					<h4 class="mb-3" data-translate="online_appointment" >Prenez un rendez-vous en ligne</h4>
+					<p class="mb-4" data-translate="emergency_help">Obtenez une assistance à tout moment en cas d'urgence.</p>
+
+						<a href="appoinment.html" class="btn btn-main btn-round-full" data-translate="appointments.book">Prendre un rendez-vous</a>
+					</div>
+				
+					<div class="feature-item mb-5 mb-lg-0">
+						<div class="feature-icon mb-4">
+							<i class="icofont-ui-clock"></i>
+						</div>
+						<span data-translate="calendar">Calendrier</span>
+						<h4 class="mb-3" data-translate="working_hours">Horaires de travail</h4>
+						<ul class="w-hours list-unstyled">
+							<li class="d-flex justify-content-between" data-translate="monday_friday">Lundi - Vendredi : <span>8:00 - 17:00</span></li>
+							<li class="d-flex justify-content-between" data-translate="saturday">Samedi : <span>8:00 - 13:00</span></li>
+						</ul>
+					</div>
+				
+					<div class="feature-item mb-5 mb-lg-0">
+						<div class="feature-icon mb-4">
+							<i class="icofont-support"></i>
+						</div>
+						<span data-translate="emergency_case">Cas d'urgence</span>
+						<h4 class="mb-3">+216-xx-xxx-xxx</h4>
+						<p data-translate="emergency_full">Obtenez une assistance à tout moment en cas d'urgence. Contactez-nous pour toute urgence.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<section class="section about">
+	<div class="container">
+		<div class="row align-items-center career-title">
+			<div class="col-lg-4 col-sm-6">
+				<div class="about-img">
+					<img src="images/about/pho1.jpg" alt="" class="img-fluid">
+					<img src="images/about/pho2.jpg" alt="" class="img-fluid mt-4">
+				</div>
+			</div>
+			<div class="col-lg-4 col-sm-6">
+				<div class="about-img mt-4 mt-lg-0">
+					<img src="images/about/pho3.jpg" alt="" class="img-fluid">
+				</div>
+			</div>
+			<div class="col-lg-4">
+				<div class="about-content pl-4 mt-4 mt-lg-0">
+					<h2 class="title-color" data-translate="discover_services">Découvrez nos services pédiatriques</h2>
+					<p class="mt-4 mb-5" data-translate="full_care">Une prise en charge complète, de la naissance à l’adolescence, avec des spécialités adaptées aux besoins de chaque enfant.</p>
+
+					<a href="service.html" class="btn btn-main-2 btn-round-full btn-icon" data-translate="our_services">Nos Servises<i class="icofont-simple-right ml-3"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- footer Start -->
+<footer class="footer section gray-bg career-title">
+	<div class="container">
+		<div class="row justify-content-center">
+
+
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="widget widget-contact mb-5 mb-lg-0">
+					<h4 class="text-capitalize mb-3" data-translate="footer.contact_us">Contactez-nous</h4>
+					<div class="divider mb-4"></div>
+
+					<div class="footer-contact-block mb-4">
+						<div class="icon d-flex align-items-center">
+							<i class="icofont-email mr-3"></i>
+							<span class="h6 mb-0" data-translate="footer.support_available">Support disponible  7j/7</span>
+						</div>
+						<h4 class="mt-2"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=NAME@email.com" target="_blank">NAME@email.com</a></h4>
+					</div>
+
+					<div class="footer-contact-block">
+						<div class="icon d-flex align-items-center">
+							<i class="icofont-support mr-3"></i>
+							<span class="h6 mb-0" data-translate="footer.working_hours">Lun. au Ven. : 8h00 - 17h00</span>
+						</div>
+						<h4 class="mt-2"><a href="tel:+23-345-67890">+23-456-6588</a></h4>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer-btm py-4 mt-5">
+			<div class="row align-items-center justify-content-between">
+				
+			</div>
+
+			<div class="row">
+				<div class="col-lg-4">
+					<a class="backtop scroll-top-to" href="#top">
+						<i class="icofont-long-arrow-up"></i>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+   
+
+    <!-- 
+    Essential Scripts
+    =====================================-->
+    <script src="plugins/jquery/jquery.js"></script>
+    <script src="plugins/bootstrap/bootstrap.min.js"></script>
+    <script src="plugins/slick-carousel/slick/slick.min.js"></script>
+    <script src="plugins/shuffle/shuffle.min.js"></script>
+
+    <!-- Configuration -->
+    <script src="js/config.js"></script>
+    
+    
+    <!-- Firebase ES6 Module -->
+    <script type="module">
+        import { firebaseManager } from './js/firebase-config.js';
+        
+        // Make it globally available for the website
+        window.firebaseManager = firebaseManager;
+        
+        // Dispatch ready event for other scripts
+        window.dispatchEvent(new CustomEvent('firebaseReady'));
+    </script>
+
+    <!-- Google Map -->
+    <script>
+        // Load Google Maps API with key from configuration
+        const mapScript = document.createElement('script');
+        mapScript.src = `https://maps.googleapis.com/maps/api/js?key=${window.GOOGLE_MAPS_API_KEY || ''}`;
+        document.head.appendChild(mapScript);
+    </script>
+    <script src="plugins/google-map/gmap.js"></script>
+    
+    <!-- Main Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/lang.js"></script>
+
+  </body>
+  </html>

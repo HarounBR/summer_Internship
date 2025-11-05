@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <!-- Basic Page Needs
+  ================================================== -->
+  <meta charset="utf-8">
+  <title data-translate="titles.Contact">Contact</title>
+
+  <!-- Mobile Specific Metas
+  ================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Health Care Medical Html5 Template">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="author" content="Themefisher">
+  <meta name="generator" content="Themefisher Novena HTML Template v1.0">
+  
+  <!-- theme meta -->
+  <meta name="theme-name" content="novena" />
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="/images/img.jpg" />
+
+  <!-- 
+  Essential stylesheets
+  =====================================-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/icofont/icofont.min.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick.css">
+  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick-theme.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <script src="js/lang.js"></script>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "3g10yB6ErlgYWHWM4",
+      });
+   })();
+</script>
+
+
+
+<!-- Your form logic 
+<script src="js/script.js"></script>-->
+</head>
+
+<body id="top">
+
+@@include('blocks/navigation.htm')
+@@include('blocks/page-title.htm', {
+"title": "Contact",
+"description": ""
+})
+<!-- contact form start -->
+
+<style>
+    .big-text{
+      font-size: medium;
+      font-weight: bold;
+    }
+    
+
+</style>
+ 
+
+<section class="section contact-info pb-0">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 col-md-6">
+        <div class="contact-block mb-4 mb-lg-0 ">
+          <i class="icofont-live-support"></i>
+          <h5 data-translate="navigation.contact">Applez nous</h5>
+          <p style=" font-weight: bold;font-size: medium;"  class="mb-3 text-b">+216-xx-xxx-xxx/+216-xx-xxx-xxx</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="contact-block mb-4 mb-lg-0 ">
+          <i class="icofont-support-faq"></i>
+          <h5 class="mt-4" data-translate="envoyez_nous_un_email">Envoyez-nous un e-mail</h5>
+          <small  class="mb-3 text-b" style=" font-weight: bold;font-size: medium;">NAME@email.com </small>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-12">
+        <div class="contact-block mb-4 mb-lg-0" >
+          <i class="icofont-location-pin"></i>
+          <h5 data-translate="adresse_du_cabinet" >Adresse du cabinet</h5>
+          
+          <small data-translate="full" class="mb-3 text-b" style=" font-weight: bold;font-size: medium;">ADDRESS </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-form-wrap section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="section-title text-center">
+          <h2 class="text-md mb-2" data-translate="contact">Contactez-nous</h2>
+          <div class="divider mx-auto my-4"></div>
+          <p class="mb-5 big-text" data-translate="remplissez_formulaire">Remplissez le formulaire ci-dessous pour toute question ou demande.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        
+        <form id="contact-form" class="contact__form ">
+         
+
+          <div class="row">
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input name="name" id="name" type="text" class="form-control" placeholder="Nom et prénom" data-translate="forms.name" required>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input name="email" id="email" type="email" class="form-control" placeholder="Votre Address Email " required data-translate="forms.email">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input name="subject" id="subject" type="text" class="form-control" placeholder="Sujet de demande" required data-translate="forms.subject">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+         
+                <input name="phone" id="phone" type="text" class="form-control" placeholder="votr numero de téléphone" required data-translate="forms.phone">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group-2 mb-4">
+            <textarea name="message" id="message" class="form-control" rows="8" placeholder="votr message" required data-translate="forms.message"></textarea>
+          </div>
+          <button class="btn btn-main btn-round-full" type="submit" data-translate="forms.submit">Envoyer</button>
+        </form>
+          <div id="toast"  ></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+@@include('blocks/footer.htm')
+@@include('footer.htm')

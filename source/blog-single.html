@@ -1,0 +1,22 @@
+@@include('header.htm', { "title":"NAME Article"  })
+@@include('blocks/navigation.htm')
+
+
+<section class="section blog-wrap pt-0 career-title">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        @@include('blocks/single-blog.htm')
+      </div>
+    </div>
+  </div>
+</section>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/blog-posts.js"></script>
+
+
+@@include('blocks/footer.htm')
+@@include('footer.htm')

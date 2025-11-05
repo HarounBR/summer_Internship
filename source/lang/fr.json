@@ -1,0 +1,89 @@
+{
+    "hero_title": "Médecin spécialiste en pédiatrie",
+    "hero_description": "Offrant des soins attentifs pour nourrissons, enfants et adolescents.",
+    
+    "contact": "Contactez-nous",
+    
+    "navigation": {
+        "home": "Accueil",
+        "about": "À propos",
+        "services": "Services",
+        "departments": "Départements",
+        "doctors": "Médecins",
+        "blog": "Blog",
+        "contact": "Contact",
+        "appointment": "Rendez-vous"
+    },
+    
+    "search": {
+        "placeholder": "Rechercher des articles...",
+        "title": "Rechercher",
+        "no_results": "Aucun résultat pour",
+        "results_found": "article(s) trouvé(s) pour",
+        "clear_search": "Effacer la recherche",
+        "searching": "Recherche en cours...",
+        "all_articles": "affichage de tous les articles",
+        "no_articles_found": "Aucun article trouvé",
+        "no_articles_description": "Aucun article ne correspond à votre recherche."
+    },
+    
+    "categories": {
+        "all": "Toutes les catégories",
+        "medicine": "Médecine",
+        "equipment": "Équipements",
+        "heart": "Cardiologie",
+        "counselling": "Consultation Gratuite",
+        "lab": "Test de Laboratoire",
+        "filtered_by": "Filtré par"
+    },
+    
+    "blog": {
+        "title": "Mes Articles",
+        "read_more": "Lire la suite",
+        "author": "Auteur",
+        "date": "Date",
+        "category": "Catégorie",
+        "no_summary": "Pas de résumé disponible",
+        "no_date": "Date non disponible"
+    },
+    
+    "pagination": {
+        "previous": "Précédent",
+        "next": "Suivant",
+        "page": "Page"
+    },
+    
+    "common": {
+        "loading": "Chargement...",
+        "error": "Erreur",
+        "try_again": "Réessayer",
+        "close": "Fermer",
+        "cancel": "Annuler",
+        "confirm": "Confirmer",
+        "save": "Enregistrer",
+        "edit": "Modifier",
+        "delete": "Supprimer"
+    },
+    
+    "forms": {
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "message": "Message",
+        "department": "Département",
+        "doctor": "Médecin",
+        "date": "Date",
+        "time": "Heure",
+        "submit": "Envoyer",
+        "required": "Requis"
+    },
+    
+    "appointments": {
+        "book": "Prendre un rendez-vous",
+        "choose_department": "Choisir le département",
+        "select_doctor": "Sélectionner un médecin",
+        "select_date": "Sélectionner une date",
+        "confirmation": "Confirmation",
+        "success": "Rendez-vous confirmé avec succès"
+    }
+}

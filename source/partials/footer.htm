@@ -1,0 +1,40 @@
+   
+
+    <!-- 
+    Essential Scripts
+    =====================================-->
+    <script src="plugins/jquery/jquery.js"></script>
+    <script src="plugins/bootstrap/bootstrap.min.js"></script>
+    <script src="plugins/slick-carousel/slick/slick.min.js"></script>
+    <script src="plugins/shuffle/shuffle.min.js"></script>
+
+    <!-- Configuration -->
+    <script src="js/config.js"></script>
+    
+    
+    <!-- Firebase ES6 Module -->
+    <script type="module">
+        import { firebaseManager } from './js/firebase-config.js';
+        
+        // Make it globally available for the website
+        window.firebaseManager = firebaseManager;
+        
+        // Dispatch ready event for other scripts
+        window.dispatchEvent(new CustomEvent('firebaseReady'));
+    </script>
+
+    <!-- Google Map -->
+    <script>
+        // Load Google Maps API with key from configuration
+        const mapScript = document.createElement('script');
+        mapScript.src = `https://maps.googleapis.com/maps/api/js?key=${window.GOOGLE_MAPS_API_KEY || ''}`;
+        document.head.appendChild(mapScript);
+    </script>
+    <script src="plugins/google-map/gmap.js"></script>
+    
+    <!-- Main Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/lang.js"></script>
+
+  </body>
+  </html>

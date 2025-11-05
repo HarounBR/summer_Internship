@@ -1,0 +1,95 @@
+@@include('header.htm',{"title":"rendez-vous"} ) 
+@@include('blocks/navigation.htm')
+@@include('blocks/page-title.htm', {
+"title": "rendez-vous",
+"description": ""
+})
+
+<style>
+    .st_toast{
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      background-color: hwb(210 55% 22%);
+      align-self: start;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 18px;
+      min-width: 280px;
+      max-width: 350px;
+      border-radius: 8px;
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+      animation: fadeIn 0.4s ease, fadeOut 0.4s ease 3.6s forwards;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+</style>
+
+<section class="appoinment section career-title">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4">
+          <div class="mt-3">
+            <div class="feature-icon mb-3">
+              <i class="icofont-support text-lg"></i>
+            </div>
+             <span class="h3" data-translate="urg">Appeler pou un service d'urgence!</span>
+              <h2 class="text-color mt-3" data-translate="phone">+216-xx-xxx-xxx</h2>
+          </div>
+      </div>
+
+      <div class="col-lg-8">
+           <div class="appoinment-wrap mt-5 mt-lg-0 pl-lg-5 ">
+            <h2 class="mb-2 title-color" data-translate="get_appointment">Prendre un rendez-vous</h2>
+            <p class="mb-4" data-translate="conf">Réservez votre rendez-vous, nous le confirmerons dans un délai de 48 heures.</p>
+               <form id="appoinment" class="appoinment-form">
+                    <div class="row">
+                         <div class="col-lg-6">
+                            <div class="form-group">
+                                <input name="date" id="date"  class="form-control" placeholder="dd/mm/yyyy" required data-translate="dot" >
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <input name="time" id="time" type="text" class="form-control" placeholder="Time" required data-translate="forms.time">
+                            </div>
+                        </div>
+                         <div class="col-lg-6">
+                            <div class="form-group">
+                                <input name="name" id="name" type="text" class="form-control" placeholder="Full Name" data-translate="f_name" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <input name="phone" id="phone" type="Number" class="form-control" placeholder="Phone Number" required data-translate="forms.phone">
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <div class="form-group">
+                                <input name="email" id="email" type="email" class="form-control" placeholder="Votre Address Email" required data-translate="forms.email">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group-2 mb-4">
+                        <textarea name="message" id="message" class="form-control" rows="6" placeholder="Your Message" required data-translate="forms.message"></textarea>
+                    </div>
+
+                    <button class="btn btn-main btn-round-full" type="submit" data-translate="appointments.book">
+                        prendre le rendez-vous<i class="icofont-simple-right ml-2"></i>
+                        
+                    </button>
+                </form>
+               <div id="toast" ></div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+@@include('blocks/footer.htm')
+@@include('footer.htm')

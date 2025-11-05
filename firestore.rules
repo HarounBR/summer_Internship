@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Articles collection - allow read/write for now (for development)
+    match /articles/{articleId} {
+      allow read, write: if true;
+    }
+    
+    // Test collection - for connection testing
+    match /test/{testId} {
+      allow read, write: if true;
+    }
+    
+    // Allow read/write access to all documents for development
+    // Note: In production, you should implement proper authentication
+    match /{document=**} {
+      allow read, write: if true;
+    }
+    match /databases/{database}/documents {
+      match /comments/{document} {
+        allow read: if true;
+        allow write: if true; // Make this more restrictive in production
+      }
+    }
+  }
+}

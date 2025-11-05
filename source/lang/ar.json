@@ -1,0 +1,89 @@
+{
+    "language_label": "اللغة",
+    "hero_title": "طبيب متخصص في صحة الطفل",
+    "hero_description": "يقدم رعاية مخصصة للرضع والأطفال والمراهقين",
+    "contact": "اتصل بنا",
+    
+    "navigation": {
+        "home": "الرئيسية",
+        "about": "من نحن",
+        "services": "الخدمات",
+        "departments": "الأقسام",
+        "doctors": "الأطباء",
+        "blog": "المدونة",
+        "contact": "اتصل بنا",
+        "appointment": "موعد"
+    },
+    
+    "search": {
+        "placeholder": "البحث عن المقالات...",
+        "title": "بحث",
+        "no_results": "لا توجد نتائج ",
+        "results_found": "مقال(مقالات) موجودة لـ",
+        "clear_search": "مسح البحث",
+        "searching": "جاري البحث...",
+        "all_articles": "عرض جميع المقالات",
+        "no_articles_found": "لم يتم العثور على مقالات",
+        "no_articles_description": "لا توجد مقالات تطابق بحثك."
+    },
+    
+    "categories": {
+        "all": "جميع الفئات",
+        "medicine": "طب",
+        "equipment": "معدات",
+        "heart": "أمراض القلب",
+        "counselling": "استشارة مجانية",
+        "lab": "فحوصات مخبرية",
+        "filtered_by": "مرشح بواسطة"
+    },
+    
+    "blog": {
+        "title": "مقالاتي",
+        "read_more": "اقرأ المزيد",
+        "author": "المؤلف",
+        "date": "التاريخ",
+        "category": "الفئة",
+        "no_summary": "لا يوجد ملخص متاح",
+        "no_date": "التاريخ غير متاح"
+    },
+    
+    "pagination": {
+        "previous": "السابق",
+        "next": "التالي",
+        "page": "صفحة"
+    },
+    
+    "common": {
+        "loading": "جاري التحميل...",
+        "error": "خطأ",
+        "try_again": "حاول مرة أخرى",
+        "close": "إغلاق",
+        "cancel": "إلغاء",
+        "confirm": "تأكيد",
+        "save": "حفظ",
+        "edit": "تحرير",
+        "delete": "حذف"
+    },
+    
+    "forms": {
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "message": "الرسالة",
+        "department": "القسم",
+        "doctor": "الطبيب",
+        "date": "التاريخ",
+        "time": "الوقت",
+        "submit": "إرسال",
+        "required": "مطلوب"
+    },
+    
+    "appointments": {
+        "book": "احجز موعداً",
+        "choose_department": "اختر القسم",
+        "select_doctor": "اختر الطبيب",
+        "select_date": "اختر التاريخ",
+        "confirmation": "تأكيد",
+        "success": "تم تأكيد الموعد بنجاح"
+    }
+}
